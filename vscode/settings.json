@@ -1,0 +1,83 @@
+{
+    "workbench.sideBar.location": "right",
+    "workbench.colorTheme": "Catppuccin Frappé",
+    "workbench.iconTheme": "catppuccin-frappe",
+    "workbench.statusBar.visible": false,
+    "editor.minimap.enabled": false,
+    "editor.hideCursorInOverviewRuler": true,
+    "editor.overviewRulerBorder": false,
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.vertical": "hidden",
+    "breadcrumbs.enabled": false,
+    "workbench.tree.renderIndentGuides": "none",
+    "explorer.decorations.colors": false,
+    "editor.bracketPairColorization.enabled": false,
+    "editor.guides.highlightActiveBracketPair": false,
+    "editor.guides.bracketPairsHorizontal": false,
+    "editor.guides.indentation": false,
+    "editor.cursorBlinking": "phase",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.renderLineHighlight": "none",
+    "editor.glyphMargin": false,
+    "editor.lineNumbers": "off",
+    "editor.showFoldingControls": "never",
+    "window.menuBarVisibility": "toggle",
+    "workbench.layoutControl.type": "menu",
+    "workbench.layoutControl.enabled": false,
+    "window.title": "${rootName} | ${activeEditorShort}",
+    "vscode_custom_css.imports": ["file:///home/whoisbel/Documents/custom.css"],
+    "settings.cycle": [
+        {
+        "id": "lineNumbers",
+        "values": [
+            { "editor.lineNumbers": "off" },
+            {"editor.lineNumbers": "on"}
+        ]
+        }
+    ],
+    "editor.scrollbar.verticalScrollbarSize": 10,
+    "editor.scrollbar.horizontalScrollbarSize": 10,
+    "apc.electron": {
+        "backgroundColor": "#1a1a1a",
+        "frame": true,
+        "transparent": true,
+        "titleBarStyle": "hiddenInset",
+        "vibrancy": "ultra-dark",
+        "trafficLightPosition": {
+            "x": 15,
+            "y": 13
+        },
+        "trafficLightPositionRight": {
+            "x": 15,
+            "y": 13
+        }
+    },
+    "editor.fontFamily": "Hack Nerd Font, monospace, 'Courier New'",
+    "apc.font.family": "GohuFont uni14 Nerd Font Mono",
+    "apc.header": {
+        "compact": 22,
+        "fontSize": 12,
+        "fontWeight": "bold"
+    },
+    "apc.sidebar.titlebar": {
+        "fontSize": 11,
+        "fontWeight": "bold"
+    },
+    "apc.stylesheet": {
+        ".tabs-container .tab.active": {
+            "border-radius": "7px !important"
+        },
+        ".scrollbar": {
+            "background": "#21222f !important"
+        }
+    },
+    "css.completion.triggerPropertyValueCompletion": false,
+    "workbench.editor.editorActionsLocation": "hidden",
+    "window.density.editorTabHeight": "compact",
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "workbench.activityBar.location": "bottom",
+    "window.commandCenter": false,
+    "apc.menubar.compact": true
+}
